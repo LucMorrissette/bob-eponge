@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>/Users/morrisse/git/bob-eponge/Content/player.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_grass.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_path.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_wall.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_roof.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_trashbin.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/tile_door.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/GameFont.spritefont</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/pickup.wav</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/player_walk.png</File>
+    <File>/Users/morrisse/git/bob-eponge/Content/footstep.wav</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

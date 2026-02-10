@@ -1,0 +1,26 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopGL
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+/build:player.png
+/build:tile_grass.png
+/build:tile_path.png
+/build:tile_wall.png
+/build:tile_roof.png
+/build:tile_trashbin.png
+/build:tile_door.png
+/build:GameFont.spritefont
+/build:pickup.wav
+/build:player_walk.png
+/build:footstep.wav

@@ -1,0 +1,12 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/Users/morrisse/git/bob-eponge/Content/footstep.wav","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/footstep.xnb","SoundEffectProcessor","SoundEffectContent",8864,8925,0.160036
+"/Users/morrisse/git/bob-eponge/Content/GameFont.spritefont","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/GameFont.xnb","FontDescriptionProcessor","SpriteFontContent",806,70682,0.690136
+"/Users/morrisse/git/bob-eponge/Content/pickup.wav","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/pickup.xnb","SoundEffectProcessor","SoundEffectContent",13274,13335,2.022595
+"/Users/morrisse/git/bob-eponge/Content/player_walk.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/player_walk.xnb","TextureProcessor","Texture2DContent",2371,98389,0.007826
+"/Users/morrisse/git/bob-eponge/Content/player.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/player.xnb","TextureProcessor","Texture2DContent",502,6229,0.078239
+"/Users/morrisse/git/bob-eponge/Content/tile_door.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_door.xnb","TextureProcessor","Texture2DContent",111,1109,0.000779
+"/Users/morrisse/git/bob-eponge/Content/tile_grass.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_grass.xnb","TextureProcessor","Texture2DContent",174,1109,0.072309
+"/Users/morrisse/git/bob-eponge/Content/tile_path.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_path.xnb","TextureProcessor","Texture2DContent",177,1109,0.00123
+"/Users/morrisse/git/bob-eponge/Content/tile_roof.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_roof.xnb","TextureProcessor","Texture2DContent",117,1109,0.000581
+"/Users/morrisse/git/bob-eponge/Content/tile_trashbin.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_trashbin.xnb","TextureProcessor","Texture2DContent",143,1109,0.000589
+"/Users/morrisse/git/bob-eponge/Content/tile_wall.png","/Users/morrisse/git/bob-eponge/Content/bin/DesktopGL/Content/tile_wall.xnb","TextureProcessor","Texture2DContent",123,1109,0.000603
